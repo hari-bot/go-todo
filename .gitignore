@@ -1,0 +1,63 @@
+# ===================================================
+# General
+# ===================================================
+.DS_Store
+Thumbs.db
+*.log
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===================================================
+# Go (Backend)
+# ===================================================
+# Binaries and build output
+/bin/
+/build/
+/dist/
+/out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Go modules & dependencies
+/vendor/
+go.sum
+
+# IDE/editor specific
+.vscode/
+.idea/
+*.swp
+
+# ===================================================
+# Node / React (Frontend)
+# ===================================================
+/frontend/node_modules/
+/frontend/build/
+/frontend/dist/
+/frontend/.next/
+/frontend/.nuxt/
+/frontend/.cache/
+/frontend/yarn-error.log
+/frontend/npm-debug.log
+/frontend/package-lock.json
+
+# Optional: if you use Yarn
+/frontend/yarn.lock
+
+# Testing and coverage
+/frontend/coverage/
+coverage/
+
+# ===================================================
+# OS-specific
+# ===================================================
+*.tmp
+*.bak
+*.old
+*.swp
